@@ -59,7 +59,19 @@ The analysis integrates four independent summary fact tables derived from Nigeri
 
 - State-Level Hotspots: Lagos recorded 39 fatalities (30 female, 9 male)—accounting for 19.7% of all state-mapped deaths—followed by Anambra (15), Ogun (13), Bayelsa (11), and Ebonyi (11). Five states (Gombe, Kogi, Plateau, Yobe, and Zamfara) recorded zero fatalities during the period.
 
-- 
+  ## Dashboard
+  
+
+![Dashboard 1 Image](Dashboard%20View%201.png)
+
+
+
+![Dashboard 2 Image](Dashboard%20View%202.png)
+
+## Link to Power BI Report
+
+Click the link to access the full Power BI Report [Click here](https://app.powerbi.com/links/YUZzfP5oR0?ctid=599f4289-8bc3-43c1-8427-f549dee0f30c&pbi_source=linkShare)
+
 
 ## Data Integrity, Limitations & Methodology Notes
 - Cross-Table Reconciliation (205 vs. 198 Fatalities): National summary tables (Annual_Trends, Victim_Demographics, Incident_Dimensions) capture 205 total fatalities, whereas State_Fatalities maps 198 fatalities (153 female, 45 male) due to 7 incidents lacking state-level attribution in source figures. Rather than forcing artificial table joins that would distort aggregations, each table was modeled independently with explicit DAX measures and documented reconciliation notes.
@@ -71,4 +83,17 @@ The analysis integrates four independent summary fact tables derived from Nigeri
 
 - Deploy Community Conflict De-Escalation & Bystander Programs: Target early-stage domestic disputes (Arguments & Misunderstandings and Infidelity / Jealousy represent 80.0% of all specified triggers) through community mediation networks, faith/traditional leader partnerships, and accessible counseling before disputes escalate to lethal violence.
 
-- Standardize GBV Incident Documentation: Partner with media monitors, law enforcement, and state Ministries of Women Affairs to enforce structured incident intake templates—reducing the 46.3% unspecified trigger rate and 51.7% unspecified mode-of-killing gap.
+- Standardize GBV Incident Documentation: Partner with media monitors, law enforcement, and state Ministries of Women Affairs to enforce structured incident intake templates, reducing the 46.3% unspecified trigger rate and 51.7% unspecified mode-of-killing gap.
+
+## Tools & Stack:
+- Power BI Desktop 
+- Power Query
+- DAX
+- CSV Data Tables
+- GitHub
+- Google Sheets
+
+## Conclusion
+
+Between 2019 and 2021, media-monitored records across Nigeria documented 180 IPV incidents and 205 fatalities, rising steadily from 62 deaths in 2019 to 74 in 2021. Although fatal IPV occurs among both men and women, it is far more dominant in women (73.7%, or 151 deaths) than in men (26.3%, or 54 deaths), with wives accounting for 50.7% of all fatalities and southern states, led by the Southwest (70 deaths) and Lagos State (39 deaths), carrying the heaviest burden.
+Addressing everyday domestic triggers, especially arguments/misunderstandings and infidelity/jealousy, which make up 80.0% of specified causes, while improving incident documentation to close high unspecified rates (46.3% for triggers and 51.7% for killing modes) is vital for effective prevention. Combining early conflict de-escalation and survivor support in high-burden corridors with standardized reporting will help stakeholders shift from reactive tracking to targeted action.
